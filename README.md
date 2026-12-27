@@ -22,22 +22,31 @@ I design analog and mixed-signal ICs in Wuhan, China. I studied at Huazhong Univ
 
 ## Projects
 
-### Converter architectures
+### AI-assisted analog design
+
+Can an AI agent tell a calibration error from a circuit limitation? I keep two forks from [Arcadia-1](https://github.com/Arcadia-1) to explore that question.
+
+| Tool | Role in a design experiment |
+| --- | --- |
+| [Virtuoso Bridge Lite](https://github.com/defineiocc02/virtuoso-bridge-lite) | An agent can inspect a schematic in Cadence Virtuoso, set up a Spectre simulation and read the results. I keep the v0.7.0 interface for reproducibility. |
+| [ADCToolbox](https://github.com/defineiocc02/ADCToolbox) | Analyze ADC output in Python or MATLAB. Compare spectral and phase plots to look for signs of timing error. |
+
+### SAR ADC architectures
 
 | Project | What to explore |
 | --- | --- |
-| [20-bit SAR digital IP](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification) | Follow a conversion through an 18-slice residue DAC, digital element matching and fixed-point reconstruction. The design targets 40 MS/s. [Design walkthrough](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/tree/main/docs/guide/deep_dive) · [RTL](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/blob/main/rtl/top/ad4080_chip_top.sv) |
-| [20-bit SAR model · 10 MS/s](https://github.com/defineiocc02/20bit10mSarAdc) | Explore partial interleaving and the time available for residue amplification. Compare the target architecture with the [behavioral results](https://github.com/defineiocc02/20bit10mSarAdc/blob/main/20b10m/model/results/report.md). |
-| [20-bit SAR model · 5 MS/s](https://github.com/defineiocc02/20bit5msar) | Trace a single-front-end Simulink model through its [model map](https://github.com/defineiocc02/20bit5msar/blob/main/analysis/model_map/README.md) and [error budget](https://github.com/defineiocc02/20bit5msar/blob/main/design/budget/ERROR_BUDGET_REV03.md). |
+| [SAR20 Digital Core](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification) | See how dynamic element matching selects 8 of 18 residue DAC elements and how the digital core reconstructs the 20-bit result. The target is 40 MS/s. [Design walkthrough](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/tree/main/docs/guide/deep_dive) · [RTL](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/blob/main/rtl/top/ad4080_chip_top.sv) |
+| [SAR20 Interleaving](https://github.com/defineiocc02/20bit10mSarAdc) | How much time does partial interleaving free up for residue amplification at 10 MS/s? Compare the design target with the [behavioral results](https://github.com/defineiocc02/20bit10mSarAdc/blob/main/20b10m/model/results/report.md). |
+| [SAR20 Simulink](https://github.com/defineiocc02/20bit5msar) | Follow a two-stage design with one front end at 5 MS/s through its [model map](https://github.com/defineiocc02/20bit5msar/blob/main/analysis/model_map/README.md) and [error budget](https://github.com/defineiocc02/20bit5msar/blob/main/design/budget/ERROR_BUDGET_REV03.md). |
 
 ### Calibration, algorithms and implementation
 
 | Project | What to explore |
 | --- | --- |
-| [12-bit SAR calibration](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc) | Separate capacitor mismatch from weight-estimation error using a [known-weight control](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc/blob/main/src/python_cal/validation/mismatch_transfer_sweep.py) and a [noise sweep](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc/blob/main/src/python_cal/analysis/sweep_noise_vs_pairs.py). |
-| [16-bit residue estimation](https://github.com/defineiocc02/SAR_ADC_Verification) | Compare seven estimators in MATLAB and inspect the [numerical tests](https://github.com/defineiocc02/SAR_ADC_Verification/blob/main/tests/run_numeric_tests.m) behind the spectral analysis. |
-| [Digital calibration RTL](https://github.com/defineiocc02/Digital_process.srcs) | Read the [calibration controller](https://github.com/defineiocc02/Digital_process.srcs/blob/main/rtl/sar_calib_ctrl_serial.sv), residue estimator and [Q8 reconstruction logic](https://github.com/defineiocc02/Digital_process.srcs/blob/main/rtl/sar_reconstruction.sv) for a split-sampling SAR ADC. |
-| [SAR16 back-end review](https://github.com/defineiocc02/SAR16_Digital_Backend_Signoff) | Trace hold, DRC and LVS findings back to the implementation reports. The [independent review](https://github.com/defineiocc02/SAR16_Digital_Backend_Signoff/blob/main/report/SAR16_独立核查报告_20260919.md) records the open signoff issues. |
+| [SAR12 Calibration](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc) | Separate capacitor mismatch from weight-estimation error in a 12-bit SAR ADC using a [known-weight control](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc/blob/main/src/python_cal/validation/mismatch_transfer_sweep.py) and a [noise sweep](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc/blob/main/src/python_cal/analysis/sweep_noise_vs_pairs.py). |
+| [SAR16 Residue Estimation](https://github.com/defineiocc02/SAR_ADC_Verification) | Compare seven residue estimators in MATLAB and inspect the [numerical tests](https://github.com/defineiocc02/SAR_ADC_Verification/blob/main/tests/run_numeric_tests.m) behind the spectral analysis. |
+| [SAR16 Reconstruction RTL](https://github.com/defineiocc02/Digital_process.srcs) | Follow the [calibration controller](https://github.com/defineiocc02/Digital_process.srcs/blob/main/rtl/sar_calib_ctrl_serial.sv), residue estimator and [Q8 reconstruction logic](https://github.com/defineiocc02/Digital_process.srcs/blob/main/rtl/sar_reconstruction.sv) from a 20-bit decision word to a signed 16-bit result. |
+| [SAR16 Back-End Review](https://github.com/defineiocc02/SAR16_Digital_Backend_Signoff) | Trace hold, DRC and LVS findings back to the implementation reports. The [independent review](https://github.com/defineiocc02/SAR16_Digital_Backend_Signoff/blob/main/report/SAR16_独立核查报告_20260919.md) records the open signoff issues. |
 
 I also work on **chopper and auto-zero circuits** for a 12-bit SAR ADC and **FPGA-based calibration** on the ACX720-V3. Those design files are private.
 
@@ -60,9 +69,8 @@ For an AI sizing agent, those two outliers change the next experiment. I'd repla
 
 I use **Python, MATLAB and Simulink** for modeling, **SPICE and Verilog-A** for circuit experiments, and **SystemVerilog** for digital implementation. I also study language models and RISC-V computer architecture.
 
-I keep the following forks as references.
+I keep these forks as study references.
 
-- **Analog EDA** · [Virtuoso Bridge Lite](https://github.com/defineiocc02/virtuoso-bridge-lite) · [ADCToolbox](https://github.com/defineiocc02/ADCToolbox)
 - **Machine learning** · [Hands-On Large Language Models](https://github.com/defineiocc02/Hands-On-Large-Language-Models) · [Dive into Deep Learning](https://github.com/defineiocc02/d2l-zh) · [Deep Learning Foundations and Concepts](https://github.com/defineiocc02/Deep_Learning_Foundation_and_Concepts-Springer)
 - **Architecture and formal methods** · [Processor architecture IP projects](https://github.com/defineiocc02/goossens-book-ip-projects) · [Lean 4 proof collection](https://github.com/defineiocc02/pequalnp-proofs)
 
