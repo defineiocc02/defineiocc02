@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" role="img" aria-labelledby="title info">
+<title id="title">Calibrated SNDR and peak INL across 100 capacitor mismatch trials</title>
+<desc id="info">One point per simulated ADC. Seeds 10062 and 10080 exceed one LSB of peak INL despite passing the dynamic checks. The horizontal scale is zoomed to show the simulated spread.</desc>
+<rect width="1120" height="408" fill="#FBF9F5"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#4a5356">
+<text x="29" y="42" font-size="24" fill="#182426" font-weight="bold">Peak INL (LSB)</text>
+<circle cx="617" cy="33.5" r="6.5" fill="#226c71"/><text x="634" y="41">98 within limit</text>
+<path d="M858 24l9 9 -9 9 -9 -9z" fill="#BD1920"/><text x="876" y="41">2 above limit</text>
+
+<path d="M89 106.8H1066" stroke="#BD1920" stroke-width="1.8" stroke-dasharray="8 6"/><text x="68" y="113.8" text-anchor="end" fill="#BD1920">1.0</text>
+<path d="M89 158.2H1066" stroke="#dedbd4" stroke-width="1" /><text x="68" y="165.2" text-anchor="end" fill="#4a5356">0.9</text>
+<path d="M89 209.6H1066" stroke="#dedbd4" stroke-width="1" /><text x="68" y="216.6" text-anchor="end" fill="#4a5356">0.8</text>
+<path d="M89 261H1066" stroke="#dedbd4" stroke-width="1" /><text x="68" y="268" text-anchor="end" fill="#4a5356">0.7</text>
+<path d="M89 312.4H1066" stroke="#dedbd4" stroke-width="1" /><text x="68" y="319.4" text-anchor="end" fill="#4a5356">0.6</text>
+<path d="M128.1 76V333" stroke="#dedbd4" stroke-width="1"/><text x="128.1" y="361" text-anchor="middle">73.6</text>
+<path d="M284.4 76V333" stroke="#dedbd4" stroke-width="1"/><text x="284.4" y="361" text-anchor="middle">73.8</text>
+<path d="M440.7 76V333" stroke="#dedbd4" stroke-width="1"/><text x="440.7" y="361" text-anchor="middle">74.0</text>
+<path d="M597 76V333" stroke="#dedbd4" stroke-width="1"/><text x="597" y="361" text-anchor="middle">74.2</text>
+<path d="M753.4 76V333" stroke="#dedbd4" stroke-width="1"/><text x="753.4" y="361" text-anchor="middle">74.4</text>
+<path d="M909.7 76V333" stroke="#dedbd4" stroke-width="1"/><text x="909.7" y="361" text-anchor="middle">74.6</text>
+<path d="M1066 76V333" stroke="#dedbd4" stroke-width="1"/><text x="1066" y="361" text-anchor="middle">74.8</text>
+<path d="M89 75V333H1066" stroke="#4a5356" stroke-opacity=".6" fill="none"/><text x="578" y="395" text-anchor="middle" fill="#182426" font-size="23">Calibrated SNDR (dB)</text>
+<g fill="#226c71" fill-opacity=".75" stroke="#FBF9F5" stroke-width="1.1">
+<circle cx="854.2" cy="208.6" r="5.8"/>
+<circle cx="978.5" cy="159.1" r="5.8"/>
+<circle cx="792.4" cy="138.2" r="5.8"/>
+<circle cx="614.2" cy="198.5" r="5.8"/>
+<circle cx="572.8" cy="263.6" r="5.8"/>
+<circle cx="872.2" cy="177.8" r="5.8"/>
+<circle cx="797.1" cy="264.8" r="5.8"/>
+<circle cx="826" cy="222.5" r="5.8"/>
+<circle cx="909.7" cy="250.2" r="5.8"/>
+<circle cx="742.4" cy="241.4" r="5.8"/>
+<circle cx="794" cy="199" r="5.8"/>
+<circle cx="725.2" cy="154.5" r="5.8"/>
+<circle cx="452.4" cy="245.2" r="5.8"/>
+<circle cx="798.7" cy="170.9" r="5.8"/>
+<circle cx="755.7" cy="257.7" r="5.8"/>
+<circle cx="749.5" cy="211.7" r="5.8"/>
+<circle cx="858.9" cy="242.1" r="5.8"/>
+<circle cx="593.9" cy="138.5" r="5.8"/>
+<circle cx="806.5" cy="136.9" r="5.8"/>
+<circle cx="756.5" cy="231.3" r="5.8"/>
+<circle cx="882.3" cy="251.8" r="5.8"/>
+<circle cx="350.1" cy="142.5" r="5.8"/>
+<circle cx="851.8" cy="216.4" r="5.8"/>
+<circle cx="681.5" cy="197.3" r="5.8"/>
+<circle cx="844" cy="248.7" r="5.8"/>
+<circle cx="650.2" cy="107.1" r="5.8"/>
+<circle cx="874.5" cy="228" r="5.8"/>
+<circle cx="716.6" cy="201.9" r="5.8"/>
+<circle cx="487.6" cy="223.8" r="5.8"/>
+<circle cx="868.3" cy="257.8" r="5.8"/>
+<circle cx="913.6" cy="257.1" r="5.8"/>
+<circle cx="751" cy="265" r="5.8"/>
+<circle cx="649.4" cy="190.8" r="5.8"/>
+<circle cx="765.9" cy="195" r="5.8"/>
+<circle cx="722.1" cy="121.9" r="5.8"/>
+<circle cx="787" cy="268.4" r="5.8"/>
+<circle cx="724.4" cy="249.1" r="5.8"/>
+<circle cx="876.9" cy="274.3" r="5.8"/>
+<circle cx="881.5" cy="191.4" r="5.8"/>
+<circle cx="587.7" cy="196.3" r="5.8"/>
+<circle cx="566.6" cy="192.4" r="5.8"/>
+<circle cx="858.1" cy="194.6" r="5.8"/>
+<circle cx="802.6" cy="161.9" r="5.8"/>
+<circle cx="772.9" cy="267.6" r="5.8"/>
+<circle cx="673.6" cy="219.4" r="5.8"/>
+<circle cx="836.2" cy="179.1" r="5.8"/>
+<circle cx="704.1" cy="233.6" r="5.8"/>
+<circle cx="827.6" cy="228.7" r="5.8"/>
+<circle cx="432.1" cy="110" r="5.8"/>
+<circle cx="744.8" cy="195.2" r="5.8"/>
+<circle cx="772.1" cy="254.9" r="5.8"/>
+<circle cx="900.3" cy="226.6" r="5.8"/>
+<circle cx="532.9" cy="119" r="5.8"/>
+<circle cx="894" cy="209.4" r="5.8"/>
+<circle cx="655.7" cy="197.8" r="5.8"/>
+<circle cx="867.5" cy="160.6" r="5.8"/>
+<circle cx="553.3" cy="132.1" r="5.8"/>
+<circle cx="671.3" cy="159.4" r="5.8"/>
+<circle cx="874.5" cy="238" r="5.8"/>
+<circle cx="1006.6" cy="245.7" r="5.8"/>
+<circle cx="880" cy="163.5" r="5.8"/>
+<circle cx="467.3" cy="201.9" r="5.8"/>
+<circle cx="708.8" cy="313.6" r="5.8"/>
+<circle cx="933.9" cy="272.5" r="5.8"/>
+<circle cx="910.5" cy="263.5" r="5.8"/>
+<circle cx="841.7" cy="281.7" r="5.8"/>
+<circle cx="780.7" cy="239.1" r="5.8"/>
+<circle cx="814.3" cy="199.9" r="5.8"/>
+<circle cx="879.2" cy="169" r="5.8"/>
+<circle cx="593.9" cy="282.4" r="5.8"/>
+<circle cx="835.4" cy="213.1" r="5.8"/>
+<circle cx="558.7" cy="194.6" r="5.8"/>
+<circle cx="821.4" cy="310.6" r="5.8"/>
+<circle cx="844.8" cy="171" r="5.8"/>
+<circle cx="908.9" cy="168.8" r="5.8"/>
+<circle cx="725.2" cy="114.8" r="5.8"/>
+<circle cx="492.3" cy="233.7" r="5.8"/>
+<circle cx="908.1" cy="151.6" r="5.8"/>
+<circle cx="771.3" cy="220.1" r="5.8"/>
+<circle cx="799.5" cy="178.2" r="5.8"/>
+<circle cx="711.9" cy="184" r="5.8"/>
+<circle cx="750.2" cy="164.2" r="5.8"/>
+<circle cx="762" cy="252.2" r="5.8"/>
+<circle cx="804.9" cy="288.5" r="5.8"/>
+<circle cx="222.7" cy="141" r="5.8"/>
+<circle cx="846.4" cy="164.7" r="5.8"/>
+<circle cx="708.8" cy="211.7" r="5.8"/>
+<circle cx="740.9" cy="197.1" r="5.8"/>
+<circle cx="808.9" cy="255.5" r="5.8"/>
+<circle cx="873.7" cy="213.9" r="5.8"/>
+<circle cx="880.8" cy="291.3" r="5.8"/>
+<circle cx="699.4" cy="177.6" r="5.8"/>
+<circle cx="740.1" cy="166.1" r="5.8"/>
+<circle cx="750.2" cy="184.9" r="5.8"/>
+<circle cx="482.9" cy="219.8" r="5.8"/>
+<circle cx="947.2" cy="235.1" r="5.8"/>
+<circle cx="654.1" cy="205" r="5.8"/>
+<circle cx="651.8" cy="158.7" r="5.8"/>
+</g>
+<g fill="#BD1920"><path d="M160.1 81.8l10 10 -10 10 -10 -10z" stroke="#FBF9F5" stroke-width="1.5"/><path stroke="#BD1920" d="M169.1 86.8l18 -17h11" fill="none" stroke-width="1.5"/><text font-size="20" font-weight="bold" x="203.1" y="76.8">10062  /  1.02918</text></g>
+<g fill="#BD1920"><path d="M442.3 96.8l10 10 -10 10 -10 -10z" stroke="#FBF9F5" stroke-width="1.5"/><path stroke="#BD1920" d="M451.3 101.8l18 -17h11" fill="none" stroke-width="1.5"/><text font-size="20" font-weight="bold" x="485.3" y="91.8">10080  /  1.00010</text></g>
+</g></svg>
