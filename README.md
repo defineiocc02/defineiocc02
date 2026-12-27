@@ -1,34 +1,35 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/defineiocc02/defineiocc02/main/assets/reedlab-dark.svg">
-  <img src="https://raw.githubusercontent.com/defineiocc02/defineiocc02/main/assets/reedlab-light.svg" width="100%" alt="ReedLab，圆日中的河流逐渐变成量化台阶">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/defineiocc02/defineiocc02/main/assets/reedlab-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/defineiocc02/defineiocc02/main/assets/reedlab-light.svg?v=2" width="100%" alt="ReedLab，AI-Driven Analog Design，AI 驱动的模拟电路设计">
 </picture>
 
-我是 **Starynight**，做高精度 SAR ADC 的行为建模、数字校准和硬件验证。调试时，我常把同一组输入送进 Python 模型和 RTL，逐拍对照，找出第一个对不上的码。
+我是 **Starynight**，研究 **AI 驱动的模拟电路设计**。我用高精度 SAR ADC 做实验，探索 AI 怎样结合电路约束和已有波形，选出最值得做的下一次仿真。
 
-[技术笔记](https://github.com/defineiocc02/Blog/tree/main/docs)　·　[复现指南](https://github.com/defineiocc02/defineiocc02/blob/main/REPOSITORY_GUIDE.md)　·　[全部仓库](https://github.com/defineiocc02?tab=repositories)
+[项目](https://github.com/defineiocc02?tab=repositories)　·　[技术笔记](https://github.com/defineiocc02/Blog/tree/main/docs)　·　[复现指南](https://github.com/defineiocc02/defineiocc02/blob/main/REPOSITORY_GUIDE.md)
 
-## 从一次转换看懂两级 SAR
+### 如果只能再跑一次仿真
 
-**粗码相同，为什么还要记住选中了哪些电容？**
+给 ADC 输入一条上升斜坡，输出码却偶尔往回跳。该增加校准次数，还是改电容阵列？
 
-在我的 [20 位两级 SAR ADC 项目](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification)中，残差 DAC 从 18 个单元中轮换选出 8 个。电容有失配，同样的粗码换一组单元，实际扣掉的电荷就可能不同。数字核因此要记录这一次的片选和开关状态，查出对应的校准权重，再结合第二级的 13 位细码，重构出 20 位输出。
+我会先在模型里用[阵列的真实权重](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc/blob/main/src/python_cal/validation/mismatch_transfer_sweep.py)解码，并关掉比较器噪声。若仍然退码，就去查冗余判决和码值映射。若退码消失，再[扫描噪声与平均次数](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc/blob/main/src/python_cal/analysis/sweep_noise_vs_pairs.py)。我希望 AI 在提出改动之前，也能说清什么结果会推翻它的判断。
 
-[电容轮换图解](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/blob/main/docs/guide/deep_dive/01_rdac_and_interleaving.md)　→　[校准与重构](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/blob/main/docs/guide/deep_dive/06_events_calib_recon.md)　→　[`recon_v21.sv`](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/blob/main/rtl/sar_core/recon_v21.sv)
+### 精选项目
 
-## 其他项目
+**[12 位 SAR ADC 校准](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc)**  
+从电容失配到数字权重，比较 Python 模型与 RTL 的校准结果。[验证记录](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc/blob/main/docs/VALIDATION_STATUS.md)
 
-| 项目 | 可以在这里看到 |
-| --- | --- |
-| [12 位 SAR 电容失配校准](https://github.com/defineiocc02/Behavioral-modeling-of-12bit-calibrated-sar-adc) | 从单位电容失配出发，对照 Python 模型和可综合 RTL 的校准结果。 |
-| [16 位 SAR 残差估计](https://github.com/defineiocc02/SAR_ADC_Verification) | 在相同噪声和失配条件下，用 MATLAB 比较七种残差估计算法。 |
-| [校准控制与定点重构](https://github.com/defineiocc02/Digital_process.srcs) | 在 SystemVerilog 中用校准权重和残差估计值，把原始判决重构为 16 位输出。 |
-| [16 位 SAR 数字后端复核](https://github.com/defineiocc02/SAR16_Digital_Backend_Signoff) | 对照布线后时序、DRC 和 LVS 报告，追踪尚未解决的签核问题。 |
+**[20 位两级 SAR ADC](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification)**  
+跟踪同一笔转换，查看残差 DAC 的片选记录如何参与定点重构。[原理图解](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/tree/main/docs/guide/deep_dive) · [转换核 RTL](https://github.com/defineiocc02/20bit_SAR_ADC_Behaviour_Verification/blob/main/rtl/sar_core/adc_digital_ip_v21.sv)
+
+**[16 位数字后端复核](https://github.com/defineiocc02/SAR16_Digital_Backend_Signoff)**  
+从时序和版图报告回查设计假设，记录仍未闭合的签核问题。[独立核查报告](https://github.com/defineiocc02/SAR16_Digital_Backend_Signoff/blob/main/report/SAR16_独立核查报告_20260919.md)
 
 <details>
-<summary>更多行为模型、开源工具与学习资料</summary>
+<summary>更多实验与工具</summary>
 
-- **两级 SAR 行为模型**　[5 MS/s 单前端](https://github.com/defineiocc02/20bit5msar) · [10 MS/s 部分交织](https://github.com/defineiocc02/20bit10mSarAdc)
-- **常用工具的 Fork**　[ADCToolbox](https://github.com/defineiocc02/ADCToolbox) · [virtuoso-bridge-lite](https://github.com/defineiocc02/virtuoso-bridge-lite)
-- **学习资料的 Fork**　[数据转换器设计](https://github.com/defineiocc02/goossens-book-ip-projects) · [动手学深度学习](https://github.com/defineiocc02/d2l-zh) · [深度学习基础](https://github.com/defineiocc02/Deep_Learning_Foundation_and_Concepts-Springer) · [大语言模型实践](https://github.com/defineiocc02/Hands-On-Large-Language-Models)
+- **建模与验证**　[校准收敛模型](https://github.com/defineiocc02/Digital_process.srcs/tree/main/analysis/surrogate) · [七种残差算法](https://github.com/defineiocc02/SAR_ADC_Verification) · [数字校准 RTL](https://github.com/defineiocc02/Digital_process.srcs)
+- **架构探索**　[5 MS/s 单前端](https://github.com/defineiocc02/20bit5msar) · [10 MS/s 部分交织](https://github.com/defineiocc02/20bit10mSarAdc)
+- **开源工具的 Fork**　[Virtuoso 与 AI Agent](https://github.com/defineiocc02/virtuoso-bridge-lite) · [ADCToolbox](https://github.com/defineiocc02/ADCToolbox)
+- **阅读资料的 Fork**　[动手学深度学习](https://github.com/defineiocc02/d2l-zh) · [深度学习基础](https://github.com/defineiocc02/Deep_Learning_Foundation_and_Concepts-Springer) · [大语言模型实践](https://github.com/defineiocc02/Hands-On-Large-Language-Models) · [处理器设计](https://github.com/defineiocc02/goossens-book-ip-projects)
 
 </details>

@@ -2,13 +2,13 @@
 <title id="name">ReedLab</title>
 <desc id="desc">A river turns into steps within the disc. An analog signal becomes a sequence of discrete levels.</desc>
 <defs>
-  <linearGradient id="paper" x1="0%" x2="100%"><stop offset="0" stop-color="#fffaf2"/><stop offset="100%" stop-color="#f7efe3"/></linearGradient>
+  <linearGradient id="paper" x1="0%" x2="100%"><stop offset="0" stop-color="#fffaf3"/><stop offset="100%" stop-color="#f7efe3"/></linearGradient>
   <linearGradient id="mesh" x1="0%" x2="100%"><stop stop-color="#4e3f31" stop-opacity="0"/><stop offset=".42" stop-color="#4e3f31" stop-opacity=".09"/><stop offset="1" stop-color="#4e3f31" stop-opacity=".085"/></linearGradient>
   <linearGradient id="red" x1="0%" x2="100%"><stop stop-color="#C90B12" stop-opacity="0"/><stop offset=".18" stop-color="#C90B12"/><stop offset="1" stop-color="#C90B12"/></linearGradient>
   <linearGradient id="traces" x1="0%" x2="100%"><stop stop-color="#4e3f31" stop-opacity="0"/><stop offset=".2" stop-color="#4e3f31" stop-opacity=".41"/><stop offset=".55" stop-color="#4e3f31" stop-opacity=".35"/><stop offset="1" stop-color="#4e3f31" stop-opacity=".20"/></linearGradient>
 </defs>
 <rect width="1200" height="266" fill="url(#paper)"/>
-<g transform="translate(34 54.28) scale(.41)">
+<g transform="translate(28 21) scale(.43)">
 <path transform="translate(191 192) scale(.583333333333) translate(-327 -362)" fill="#C90B12" d="M88.304 337A240 240 0 1 1 526.777 495H465V464H395V433H329V423C329 395 371 395 371 370C371 328 234 306 88.304 337Z M87.169 353C181 333 302 342 302 365C302 387 190 394 190 436C190 456 216 464 258 464H345V495H416V526H502.226A240 240 0 0 1 87.169 353Z"/>
 <g transform="translate(372 192) scale(.56) translate(-610 -362)" fill="#211D1A" fill-rule="evenodd">
 <path d="M610 229H749C821 229 857 256 857 301C857 341 829 367 790 376L845 458C861 482 879 499 904 510V512H833C812 512 803 506 791 487L729 380L705 378V464C705 491 713 495 741 510V512H610V510C637 496 645 487 645 464V274C645 251 635 245 610 231ZM705 244V367Q714 368 725 368C769 368 792 344 792 303C792 264 769 244 726 244Z"/>
@@ -52,4 +52,29 @@
 </g>
 <path d="M570 140.9Q582.27 124.9 594.55 108.26Q606.82 91.62 619.09 77.49Q631.36 63.42 643.64 54.54Q655.91 45.76 668.18 43.56Q680.45 41.46 692.73 45.69Q705 49.97 717.27 58.94Q729.55 67.92 741.82 79.31Q754.09 90.66 766.36 102.39Q778.64 114.06 790.91 124.91Q803.18 135.71 815.45 145.42Q827.73 155.11 840 163.92V162H864V186H888V198H912V210H936V210H960V210H984V186H1008V162H1032V126H1056V102H1080V66H1104V54H1128V42H1152V54H1176V66H1200V78H1224V102H1248" fill="none" stroke="url(#red)" stroke-linejoin="round" stroke-width="3.6"/>
 <g fill="#C90B12"><circle cx="840" cy="162" r="3.35"/><circle cx="864" cy="186" r="3.35"/><circle cx="888" cy="198" r="3.35"/><circle cx="912" cy="210" r="3.35"/><circle cx="936" cy="210" r="3.35"/><circle cx="960" cy="210" r="3.35"/><circle cx="984" cy="186" r="3.35"/><circle cx="1008" cy="162" r="3.35"/><circle cx="1032" cy="126" r="3.35"/><circle cx="1056" cy="102" r="3.35"/><circle cx="1080" cy="66" r="3.35"/><circle cx="1104" cy="54" r="3.35"/><circle cx="1128" cy="42" r="3.35"/><circle cx="1152" cy="54" r="3.35"/><circle cx="1176" cy="66" r="3.35"/></g>
+<g transform="translate(53 195) scale(1.0812)" fill="none" stroke="#332B25" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-label="AI-Driven Analog Design">
+<path transform="translate(0 0)" d="M0 20L8 0L16 20M3 13H13"/>
+<path transform="translate(23.1 0)" d="M2 0V20"/>
+<path transform="translate(34.2 0)" d="M0 10H9"/>
+<path transform="translate(50.300000000000004 0)" d="M0 0H5C18 0 18 20 5 20H0Z"/>
+<path transform="translate(72.4 0)" d="M0 20V0H7C16 0 16 11 7 11H0M7 11L15 20"/>
+<path transform="translate(94.5 0)" d="M2 0V20"/>
+<path transform="translate(105.6 0)" d="M0 0L8 20L16 0"/>
+<path transform="translate(128.7 0)" d="M13 0H0V20H13M0 10H11"/>
+<path transform="translate(148.79999999999998 0)" d="M0 20V0L15 20V0"/>
+
+<path transform="translate(186.99999999999997 0)" d="M0 20L8 0L16 20M3 13H13"/>
+<path transform="translate(210.09999999999997 0)" d="M0 20V0L15 20V0"/>
+<path transform="translate(232.19999999999996 0)" d="M0 20L8 0L16 20M3 13H13"/>
+<path transform="translate(255.29999999999995 0)" d="M0 0V20H13"/>
+<path transform="translate(275.4 0)" d="M8.5 0C20 0 20 20 8.5 20C-3 20 -3 0 8.5 0Z"/>
+<path transform="translate(299.5 0)" d="M15.5 3C12 -2 0 -2 0 10C0 20 9 22 16 18V11H10"/>
+
+<path transform="translate(339.70000000000005 0)" d="M0 0H5C18 0 18 20 5 20H0Z"/>
+<path transform="translate(361.80000000000007 0)" d="M13 0H0V20H13M0 10H11"/>
+<path transform="translate(381.9000000000001 0)" d="M13 2.5C9 -1.5 0 -1 0 4.5C0 11 14 8 14 15C14 20 6 22 0 17.2"/>
+<path transform="translate(403.0000000000001 0)" d="M2 0V20"/>
+<path transform="translate(414.10000000000014 0)" d="M15.5 3C12 -2 0 -2 0 10C0 20 9 22 16 18V11H10"/>
+<path transform="translate(438.20000000000016 0)" d="M0 20V0L15 20V0"/>
+</g>
 </svg>
